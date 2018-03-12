@@ -1,5 +1,5 @@
-##How To Install
-###Basic Installation
+## How To Install
+### Basic Installation
 
 On Unix-like systems, please follow the basic installation process below:
 
@@ -24,12 +24,12 @@ This process installs 2 commands, **dawgdic-build** and **dawgdic-find**, and he
     * Define classes for finding keys in a dictionary.
     * Define classes for completing keys from a given prefix. 
 
-###Without Installation
+### Without Installation
 
 If you need to use **dawgdic** without installation, e.g., on Windows. Please copy headers in src/dawgdic to your project directory or include directory.
 
-##How To Use
-###Bulding Dictionary
+## How To Use
+### Bulding Dictionary
 
 The construction process is as follows:
 
@@ -69,7 +69,7 @@ std::ofstream dic_file("test.dic", ios::binary);
 dic.Write(&dic_file);
 ```
 
-###Accessing Dictionary
+### Accessing Dictionary
 
 The following sample code gives the way of simple dictionary lookups. If you need to find keys in prefixes of an input string, please use a member function **Follow()** of **dawgdic::Dictionary**.
 
@@ -93,8 +93,8 @@ if (dic.Find("banana") < 0)
   std::cout << "banana: not found" << std::endl;
 ```
 
-##References
-###Related Papers
+## References
+### Related Papers
 
 1. Aoe, J.: **An Efficient Digital Search Algorithm by Using a Double-Array Structure.**
   * IEEE Transactions on Software Engineering 15(9) (September 1989) 1066-1077 
@@ -111,7 +111,7 @@ if (dic.Find("banana") < 0)
 1. Yata, S., Morita, K., Fuketa, M., Aoe, J.: **Fast String Matching with Space-efficient Word Graphs.**
   * Innovations in Information Technology (Innovations '08) Al Ain, United Arab Emirates (December 2008) 79-83 
 
-###Related Web Pages
+### Related Web Pages
 
 1. Jan Daciuk: Jan Daciuk, **Dept of Knowledge Engineering, Gdansk University of Technology**
   * http://www.eti.pg.gda.pl/katedry/kiw/pracownicy/Jan.Daciuk/personal/ 
